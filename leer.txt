@@ -1,0 +1,25 @@
+En este caso el sitio se estructura en forma dinámica.
+
+se reorganizaron los archivos en distintas carpetas y se agregaron 3 más:
+
+*[css]
+    |_ estilos.css
+    |_ estilos2.css (se agregó y es solicitado por "layout2.php")
+
+*[includes]
+    |_ (cualquier archivo requerido)
+
+*[layouts]   (las distintas vistas de usuario)
+    |_ layout.php
+    |_ layout2.php (se agregó y requiere "estilos2.css")
+   
+*[modulos]   (los contenidos que se publican)
+    |_ aparte.php (se agregó y requiere "layout2.php")
+    |_ home.php
+    |_ pantalla1.php
+    |_ pantalla2.php
+    |_ pantalla3.php
+    |_ pantalla4.php
+
+*index.php  (el constructor de la página)
+*conf.php   (matríz con información de todo el sitio)

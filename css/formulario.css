@@ -1,0 +1,29 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.form-inline{
+    margin: 2rem auto;
+    border: solid 1px #fff;
+}
+.form-inline div{
+    display: flex;
+    flex-direction: row;
+    margin: 1rem;
+}
+.form-inline label{
+    display: block;
+    width: 10rem;
+    text-align: right;
+    color: #fff;
+}
